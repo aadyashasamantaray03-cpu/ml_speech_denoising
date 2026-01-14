@@ -1,4 +1,4 @@
-# ML-Based Speech Denoising using Adaptive Filtering
+# ML-Based Speech Denoising
 
 This project presents machine learning–based formulations of classical
 adaptive noise cancellation techniques for speech denoising using a
