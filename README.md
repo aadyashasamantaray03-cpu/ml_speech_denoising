@@ -39,7 +39,7 @@ noisy speech to reconstruct the denoised signal.
 
 ---
 
-## Results Summary
+## Results 
 
 | Method | MSE | SNR Improvement |
 |------|-----|----------------|
